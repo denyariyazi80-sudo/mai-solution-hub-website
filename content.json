@@ -1,3 +1,4 @@
+
 {
   "brand": {
     "name": "MAI Solution Hub",
@@ -7,29 +8,34 @@
     "email": "maisolution.id@gmail.com"
   },
   "navigation": [
+    {"id": "home", "label": "Beranda"},
+    {"id": "technology", "label": "Technology"},
+    {"id": "consulting", "label": "Consulting"},
+    {"id": "academy", "label": "Academy"},
+    {"id": "portfolio", "label": "Portfolio"},
+    {"id": "contact", "label": "Contact"}
+  ],
+  "divisions": [
     {
-      "id": "home",
-      "label": "Beranda"
+      "id": "consulting",
+      "name": "Mai Solusindo Consulting",
+      "tagline": "Solusi Tepat · Strategi Kuat · Hasil Nyata",
+      "description": "Pendampingan legalitas, konsultasi bisnis, compliance, manajemen, dan pengembangan organisasi.",
+      "image": "mai-solusindo-consulting.png"
     },
     {
       "id": "technology",
-      "label": "Technology"
-    },
-    {
-      "id": "consulting",
-      "label": "Consulting"
+      "name": "Mai Solusindo Technology",
+      "tagline": "Inovasi · Solusi · Teknologi",
+      "description": "Pengembangan teknologi digital, AI, aplikasi, sistem informasi, dan otomasi bisnis.",
+      "image": "mai-solusindo-technology.png"
     },
     {
       "id": "academy",
-      "label": "Academy"
-    },
-    {
-      "id": "portfolio",
-      "label": "Portfolio"
-    },
-    {
-      "id": "contact",
-      "label": "Contact"
+      "name": "Mai Solusindo Academy",
+      "tagline": "Belajar · Berkembang · Berdampak",
+      "description": "Pendidikan, pelatihan, dan pengembangan kompetensi individu maupun organisasi.",
+      "image": "mai-solusindo-academy.png"
     }
   ],
   "products": [
@@ -38,16 +44,16 @@
       "name": "MAI Business Agentic AI",
       "category": "Business Automation",
       "description": "Solusi AI untuk membantu proses penjualan, pengelolaan pelanggan, sales pipeline, dan otomatisasi tindak lanjut.",
-      "image": "assets/products/mai-business-agentic-ai.jpg",
+      "image": "mai-business-agentic-ai.png",
       "status": "Development",
       "url": ""
     },
     {
       "id": "mai-nexus-ai",
-      "name": "MAI Nexus AI",
-      "category": "AI SaaS Platform",
-      "description": "Ekosistem aplikasi berbasis AI untuk mendukung operasional organisasi dan berbagai sektor usaha.",
-      "image": "assets/products/mai-nexus-ai.jpg",
+      "name": "MAI Nexus AI Education",
+      "category": "Education SaaS",
+      "description": "Platform sistem operasi pendidikan berbasis AI untuk mendukung administrasi sekolah, keuangan, pembelajaran, dan pengembangan peserta didik.",
+      "image": "mai-nexus-ai-education.png",
       "status": "MVP",
       "url": ""
     },
@@ -56,9 +62,41 @@
       "name": "Patuh AI",
       "category": "RegTech",
       "description": "Sistem pendukung pemantauan kepatuhan dan early warning untuk BPR dan BPRS.",
-      "image": "assets/products/patuh-ai.jpg",
+      "image": "",
       "status": "Development",
       "url": ""
+    }
+  ],
+  "legalities": [
+    {
+      "id": "cv",
+      "name": "Pendirian CV",
+      "description": "Pendampingan pendirian badan usaha Commanditaire Vennootschap.",
+      "image": "cv.png"
+    },
+    {
+      "id": "pt",
+      "name": "Pendirian PT",
+      "description": "Layanan pendirian Perseroan Terbatas untuk kebutuhan bisnis.",
+      "image": "pt.png"
+    },
+    {
+      "id": "pt-perorangan",
+      "name": "PT Perorangan",
+      "description": "Pendampingan pendirian Perseroan Perorangan untuk pelaku usaha.",
+      "image": "ptperseorangan.png"
+    },
+    {
+      "id": "yayasan",
+      "name": "Pendirian Yayasan",
+      "description": "Pendampingan pendirian yayasan dan kelengkapan legalitasnya.",
+      "image": "yayasan.png"
+    },
+    {
+      "id": "koperasi",
+      "name": "Pendirian Koperasi",
+      "description": "Pendampingan pembentukan koperasi dan administrasi legalitas.",
+      "image": "koperasi.png"
     }
   ],
   "services": {
@@ -70,10 +108,11 @@
       "Digital Marketing"
     ],
     "consulting": [
-      "Pendirian PT dan CV",
+      "Pendirian PT, CV, Yayasan dan Koperasi",
       "NIB dan OSS RBA",
       "HAKI",
       "Business dan Management Consulting",
+      "Compliance Consulting",
       "SOP dan Organization Development",
       "Keuangan dan Pengembangan UMKM"
     ],
@@ -93,4 +132,4 @@
     "tiktok": "",
     "linkedin": ""
   }
-  }
+}
