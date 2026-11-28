@@ -295,4 +295,24 @@
                                                                                                                                                                                                                                                                                                                                                     font-size: 27px;
                                                                                                                                                                                                                                                                                                                                                       }
                                                                                                                                                                                                                                                                                                                                                       }
-                                                                                                                                                                                                                                                                                                                                                      
+                                                                                                                                                                                                                                                                                                                                                   
+/* Official MAI logo */
+.logo {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.logo img {
+  display: block;
+  width: 58px;
+  height: 58px;
+  object-fit: contain;
+}
+
+@media (max-width: 800px) {
+  .logo img {
+    width: 48px;
+    height: 48px;
+  }
+}
