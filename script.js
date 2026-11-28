@@ -1,30 +1,26 @@
 
-// MAI Solution Hub Website
-
 document.addEventListener("DOMContentLoaded", function () {
+  // Update copyright year
+  const year = document.getElementById("year");
+  if (year) year.textContent = new Date().getFullYear();
 
-  // Memperbarui tahun copyright secara otomatis
-    const footerText = document.querySelector("footer p");
+  // Mobile navigation
+  const menuButton = document.querySelector(".menu-toggle");
+  const navigation = document.querySelector(".main-nav");
 
-      if (footerText) {
-          footerText.textContent =
-                "© " + new Date().getFullYear() +
-                      " MAI Solution Hub. All Rights Reserved.";
-                        }
+  if (menuButton && navigation) {
+    menuButton.addEventListener("click", function () {
+      const isOpen = navigation.classList.toggle("open");
+      menuButton.setAttribute("aria-expanded", isOpen);
+      menuButton.textContent = isOpen ? "✕" : "☰";
+    });
 
-                          // Efek halus saat membuka bagian halaman
-                            document.querySelectorAll('a[href^="#"]').forEach(function (link) {
-                                link.addEventListener("click", function (event) {
-                                      const target = document.querySelector(this.getAttribute("href"));
-
-                                            if (target) {
-                                                    event.preventDefault();
-                                                            target.scrollIntoView({
-                                                                      behavior: "smooth"
-                                                                              });
-                                                                                    }
-                                                                                        });
-                                                                                          });
-
-                                                                                          });
-                                                                                          
+    navigation.querySelectorAll("a").forEach(function (link) {
+      link.addEventListener("click", function () {
+        navigation.classList.remove("open");
+        menuButton.setAttribute("aria-expanded", "false");
+        menuButton.textContent = "☰";
+      });
+    });
+  }
+});
