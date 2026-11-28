@@ -124,7 +124,33 @@
       "Sales dan Customer Service",
       "Corporate Training"
     ]
+  },"academy_programs": [
+  {
+    "name": "Artificial Intelligence",
+    "description": "Solusi cerdas untuk otomasi, analisis, dan pertumbuhan bisnis.",
+    "image": "academy-ai.png"
   },
+  {
+    "name": "Digital Marketing",
+    "description": "Strategi digital untuk membangun brand, menjangkau pelanggan, dan meningkatkan penjualan.",
+    "image": "academy-digital-marketing.png"
+  },
+  {
+    "name": "Leadership",
+    "description": "Mengembangkan jiwa kepemimpinan visioner, adaptif, dan berdampak.",
+    "image": "academy-leadership.png"
+  },
+  {
+    "name": "Public Speaking",
+    "description": "Meningkatkan kemampuan komunikasi, kepercayaan diri, dan presentasi yang persuasif.",
+    "image": "academy-public-speaking.png"
+  },
+  {
+    "name": "Corporate Training",
+    "description": "Program pelatihan terstruktur untuk meningkatkan kompetensi tim dan kinerja organisasi.",
+    "image": "academy-corporate-training.png"
+  }
+],
   "portfolio": [],
   "articles": [],
   "social": {
