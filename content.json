@@ -1,0 +1,96 @@
+{
+  "brand": {
+    "name": "MAI Solution Hub",
+    "tagline": "Innovation, Collaboration, Transformation",
+    "positioning": "Empowering Business Through Technology, Consulting & Academy",
+    "whatsapp": "6281214874377",
+    "email": "maisolution.id@gmail.com"
+  },
+  "navigation": [
+    {
+      "id": "home",
+      "label": "Beranda"
+    },
+    {
+      "id": "technology",
+      "label": "Technology"
+    },
+    {
+      "id": "consulting",
+      "label": "Consulting"
+    },
+    {
+      "id": "academy",
+      "label": "Academy"
+    },
+    {
+      "id": "portfolio",
+      "label": "Portfolio"
+    },
+    {
+      "id": "contact",
+      "label": "Contact"
+    }
+  ],
+  "products": [
+    {
+      "id": "mai-business-agentic-ai",
+      "name": "MAI Business Agentic AI",
+      "category": "Business Automation",
+      "description": "Solusi AI untuk membantu proses penjualan, pengelolaan pelanggan, sales pipeline, dan otomatisasi tindak lanjut.",
+      "image": "assets/products/mai-business-agentic-ai.jpg",
+      "status": "Development",
+      "url": ""
+    },
+    {
+      "id": "mai-nexus-ai",
+      "name": "MAI Nexus AI",
+      "category": "AI SaaS Platform",
+      "description": "Ekosistem aplikasi berbasis AI untuk mendukung operasional organisasi dan berbagai sektor usaha.",
+      "image": "assets/products/mai-nexus-ai.jpg",
+      "status": "MVP",
+      "url": ""
+    },
+    {
+      "id": "patuh-ai",
+      "name": "Patuh AI",
+      "category": "RegTech",
+      "description": "Sistem pendukung pemantauan kepatuhan dan early warning untuk BPR dan BPRS.",
+      "image": "assets/products/patuh-ai.jpg",
+      "status": "Development",
+      "url": ""
+    }
+  ],
+  "services": {
+    "technology": [
+      "AI Agent dan Business Automation",
+      "Website dan Aplikasi",
+      "CRM dan ERP",
+      "Chatbot dan Integrasi Sistem",
+      "Digital Marketing"
+    ],
+    "consulting": [
+      "Pendirian PT dan CV",
+      "NIB dan OSS RBA",
+      "HAKI",
+      "Business dan Management Consulting",
+      "SOP dan Organization Development",
+      "Keuangan dan Pengembangan UMKM"
+    ],
+    "academy": [
+      "Artificial Intelligence",
+      "Digital Marketing",
+      "Leadership",
+      "Public Speaking",
+      "Sales dan Customer Service",
+      "Corporate Training"
+    ]
+  },
+  "portfolio": [],
+  "articles": [],
+  "social": {
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": ""
+  }
+  }
