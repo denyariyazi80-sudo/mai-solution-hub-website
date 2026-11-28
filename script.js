@@ -176,7 +176,20 @@ document.addEventListener("DOMContentLoaded", async function () {
           <h1>Learning & Professional Development</h1>
           <p>Program pembelajaran dan pengembangan kompetensi individu maupun organisasi.</p>
           <h2>Program Academy</h2>
-          ${serviceCards(services.academy)}
+<div class="product-grid academy-grid">
+  ${(content.academy_programs || []).map(item => `
+    <article class="product-card academy-card">
+      <img class="product-image academy-image" src="${esc(item.image)}" alt="${esc(item.name)}" loading="lazy">
+      <div class="product-info">
+        <h3>${esc(item.name)}</h3>
+        <p>${esc(item.description)}</p>
+        <a class="text-button" href="https://wa.me/${esc(brand.whatsapp)}?text=${encodeURIComponent("Saya tertarik dengan program " + item.name)}" target="_blank" rel="noopener">Tanya Program →</a>
+      </div>
+    </article>
+  `).join("")}
+</div>
+<h2>Layanan Pengembangan Kompetensi</h2>
+${serviceCards(services.academy)}
         </section>
       `,
 
